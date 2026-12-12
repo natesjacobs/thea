@@ -9,6 +9,7 @@ offset,event,confidence,notes
 +10 min,Contact zone vaporized; shocks of tens to hundreds of GPa cross both mantles,Moderate,Energy ~4-10 x 10^31 J. Peak temperatures above 10^4 K (estimate).
 +1 hr,Theia's mantle smeared into an arm; its core ploughs into Earth's mantle,Moderate,
 +5 hr,Debris torqued into orbit; part of Theia returns for a second hit,Moderate,In the hot-Theia case a 1.5-1.8 lunar-mass body separates intact (Denton et al. 2026).
++7.5 hr,Second pass: remnant returns to ~9600 km and sheds ~0.6 lunar masses,Modeled,Survives at 1.0 lunar mass on strength. See impact-scenario-1.md.
 +1 day,Theia's core merged with Earth's,Moderate,Explains the Moon's ~1-1.5% core.
 +1 day,Earth spins in ~5 hr inside a rock-vapor atmosphere,Moderate,2-3 hr in high-angular-momentum models. Photosphere ~2000-2300 K.
 +1 day,~2% of Earth's mass in Theia mantle reaches the lower mantle,Contested,Possible origin of the LLVPs (Yuan et al. 2023).
