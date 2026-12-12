@@ -49,6 +49,8 @@ The distance does not shrink steadily. Over the year Theia loops around Earth. S
 
 ## Theia from Earth
 
+Morning, evening and local times in this file assume prograde spin with the axis upright. A-004 needs a partly retrograde spin, which flips them. Under A-017, Theia rises before the Sun and the impact lands at ~8 a.m. See `last-hours-1.md`.
+
 **Why it came out of the evening twilight.** Theia's orbit was slightly larger but more stretched. A year out it was west of the Sun, a morning object. It passed opposition, then drifted east into the evening sky and sank toward the Sun for months. In the last weeks it was a thin crescent close to the Sun, approaching Earth from almost the Sun's direction.
 
 | Before impact | Where | Size | Brightness | Lit |
