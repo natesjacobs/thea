@@ -15,9 +15,9 @@ A giant impact is consensus. Which impact is not. Every model has to explain thr
 - **Half-Earth** (Canup 2012). Two near-equal bodies. Both end up the same mixture, so the isotopes match automatically. Leaves too much angular momentum.
 - **Synestia** (Lock & Stewart 2017, 2018). The impact is energetic enough that Earth stops being a planet. It becomes a spinning doughnut of rock vapor. The Moon grows inside it and equilibrates with it. Explains the isotopes and the volatile loss.
 - **Many impacts** (Rufu et al. 2017). Twenty or so smaller hits, each making a moonlet. The moonlets merge over tens of Myr. Averaging dilutes any one impactor.
-- **Immediate satellite** (Kegerreis et al. 2022; Denton et al. 2026). At high resolution, or with real rock strength, a Moon-mass body is thrown straight into orbit within hours. Denton: a hot but solid Theia, ~2,000 K at the surface, leaves an intact remnant of 1.5–1.8 lunar masses. A molten Theia leaves a disk. Popular coverage reported this backwards.
+- **Immediate satellite** (Kegerreis et al. 2022; Denton et al. 2026). At high resolution, or with real rock strength, a Moon-mass body is thrown straight into orbit within hours. Denton: a hot but solid Theia, ~2,000 K at the surface, leaves an intact remnant of 1.5–1.8 lunar masses. A colder, stronger Theia, as in a later impact, leaves a classic disk.
 
-**Where it stands.** No model wins. The newest isotope data (Hopp et al. 2025) point to Theia being already Earth-like: born in the inner Solar System, from the same material, possibly slightly closer to the Sun. That rescues the canonical impact without needing heavy mixing. It is the simplest reading and this anchor follows it.
+**Where it stands.** No model wins. The newest isotope data (Hopp et al. 2025) point to Theia being already Earth-like: born in the inner Solar System, from the same material, possibly slightly closer to the Sun. That rescues the canonical impact without needing heavy mixing. It is the simplest reading and this anchor follows it. With Theia hot but solid, the Moon is thrown out intact within hours (A-017, A-018).
 
 ## Theia
 
@@ -116,7 +116,7 @@ How fast depends on the model.
 | Synestia | Years to decades | Grows inside tens of bars of rock vapor at 3,000–4,000 K |
 | Many impacts | Tens of Myr | Moonlets merge |
 
-Composite: most of the mass is in place within 1–100 years. The surface is molten throughout.
+This anchor: an intact body separates at ~5 hr (A-018). Other models put most of the mass in place within 1–100 years. The surface is molten throughout.
 
 From Earth, through breaks in the cloud: a red-orange Moon, ~10° across, twenty times its present width. It crosses the sky in hours. Its orbital period is ~10–15 hr. *Estimate.*
 
