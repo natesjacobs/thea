@@ -47,6 +47,28 @@ def contact(phi_deg=PHI, beta_deg=BETA):
     return [(pos[i] - cp, vel[i] - cv) for i in range(3)]
 
 
+L_EM = 3.5e34                  # kg m^2 s^-1
+L_TARGET, OBL_TARGET = 1.8, 70.0   # A-023: Cuk et al. 2016 main run
+
+
+def spin_budget():
+    """Pre-impact spin that leaves L_TARGET at OBL_TARGET after the hit (slowest such spin).
+    Spin angular momentum calibrated as in synestia_check.py."""
+    st = contact()
+    r, v = (st[2][0] - st[1][0]) * 1e3, (st[2][1] - st[1][1]) * 1e3
+    mu = GM[1] * GM[2] / (GM[1] + GM[2]) / A.GM_E * 5.972e24
+    l_hit = mu * np.cross(r, v) / L_EM
+    z = np.array([0.0, 0.0, 1.0])
+    h = l_hit - (l_hit @ z) * z
+    h /= np.linalg.norm(h)
+    o = math.radians(OBL_TARGET)
+    total = L_TARGET * (math.sin(o) * h + math.cos(o) * z)
+    spin = total - l_hit
+    day = 2.7 * (A.M_PE / 1.05) ** 1.54 * 2.4 / np.linalg.norm(spin)
+    return dict(axis=spin / np.linalg.norm(spin), day=day, pre_obl=angle(spin, z),
+                L=np.linalg.norm(total), post_obl=angle(total, z), hit=np.linalg.norm(l_hit))
+
+
 def make_sim(state, t0=0.0):
     s = rebound.Simulation()
     s.G, s.integrator, s.t = 1.0, "ias15", t0
@@ -189,15 +211,15 @@ def tables():
     print(f"Theia wider than the full Moon: {-tm / DAY:.1f} d out; tide on Earth = today's lunar: "
           f"{-te_ / DAY:.1f} d; on Theia: {-tt_ / DAY:.1f} d")
     S, E, T = P(0.0)
-    _, v = P(0.0), V(0.0)
-    r, w = T - E, V(0.0)[2] - V(0.0)[1]
-    axis = np.cross(r, w); axis /= np.linalg.norm(axis)      # spin axis aligned with the hit (A-004)
-    proj = lambda x: x - (x @ axis) * axis
-    to_sun, to_hit = proj(S - E), proj(r)
-    ha = angle(to_sun, to_hit) * (1 if np.cross(to_sun, to_hit) @ axis > 0 else -1)
-    obliq = angle(axis, np.array([0, 0, 1.0]))
-    print(f"Spin axis along the hit: obliquity {obliq:.0f} deg. Contact point on the equator, "
-          f"{ha:+.0f} deg from the Sun -> local time {12 + ha / 15:.1f} h")
+    sp = spin_budget()
+    u = sp["axis"]
+    proj = lambda x: x - (x @ u) * u
+    to_sun, to_hit = proj(S - E), proj(T - E)
+    ha = angle(to_sun, to_hit) * (1 if np.cross(to_sun, to_hit) @ u > 0 else -1)
+    lat = 90 - angle(u, T - E)
+    print(f"Pre-impact spin (A-004): {sp['day']:.2f} h day, axis {sp['pre_obl']:.0f} deg from the orbit normal. "
+          f"Contact at latitude {lat:+.0f}, {ha:+.0f} deg from the Sun -> local time {12 + ha / 15:.1f} h")
+    print(f"After impact: total {sp['L']:.2f} L_EM, obliquity {sp['post_obl']:.0f} deg (A-023)")
     ecl = 0
     for t in grid_fine[: 4 * 60]:
         S, E, T = P(t)

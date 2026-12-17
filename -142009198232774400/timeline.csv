@@ -8,7 +8,7 @@ offset,event,confidence,notes
 -6 d,Theia enters Earth's Hill sphere (~1.5 million km),Modeled,Closing at ~2.7 km/s. A crescent at least 33 deg east of the Sun. See last-years-approach-2.md.
 -1 hr,Theia ~16 degrees wide in Earth's sky at ~33000 km,Modeled,
 -19 min,Theia crosses the Roche limit (~18500 km),Modeled,Too fast to break up. Both bodies bulge.
-0,Contact at ~30 degrees and ~9.2 km/s,Moderate,Theia ~0.30 Earth masses; proto-Earth 0.71 with a 4-hr day. Synestia path (A-021). Late afternoon on the equator.
+0,Contact at ~30 degrees and ~9.2 km/s,Moderate,Theia ~0.30 Earth masses; proto-Earth 0.71 with a 2.9-hr day spinning backwards and tipped over. Synestia path (A-021). About 8 a.m. on the equator.
 +10 min,Contact zone vaporized; shocks of tens to hundreds of GPa cross both bodies,Moderate,Energy ~5 x 10^31 J (estimate). Peak temperatures above 10^4 K (estimate).
 +1 hr,Theia flattened against Earth; its core ploughs into Earth's mantle,Moderate,
 +1 day,Mass settles into a synestia ~50000 km across,Model-dependent,One body of rock vapor and melt; no edge between planet and disk (Lock et al. 2018). Photosphere ~2300 K.
@@ -16,11 +16,12 @@ offset,event,confidence,notes
 +1 day,~2% of Earth's mass in Theia mantle reaches the lower mantle,Contested,Possible origin of the LLVPs (Yuan et al. 2023). Modeled for a canonical impact; may not survive a synestia's mixing.
 +weeks,Seed moonlet forms in the outer vapor beyond the Roche limit,Model-dependent,A few tenths of a lunar mass (Lock et al. 2018).
 +1 yr,Moon most of the way grown from condensing rock vapor,Model-dependent,Condensation ~1 lunar mass per year at first (Lock et al. 2018). Volatiles lost in the hot vapor.
-+several to tens of yr,Synestia cools and contracts inside the Moon's orbit; Earth a planet again,Model-dependent,Moon a few Earth radii out. Earth spins near breakup ~2-3 hr (estimate).
++several to tens of yr,Synestia cools and contracts inside the Moon's orbit; Earth a planet again,Model-dependent,Moon a few Earth radii out. Earth spins ~2.5 hr; tilted 70 deg.
 +tens to +1000 yr,Earth's rock-vapor atmosphere cools and rains out,Moderate,Volatiles lost by slow leak into 98-99% saturated vapor (Nie & Dauphas 2019).
 +1 kyr,Lunar magma ocean ~80% solid,Moderate,Olivine and pyroxene sink (Elkins-Tanton et al. 2011).
 +1 kyr,Plagioclase floats; highland crust begins,Moderate,Final thickness 40-50 km. The Moon's glow fades.
-+10 kyr to +1 Myr,Moon recedes past ~10-20 Earth radii; spin drain through evection,Estimate,Angular momentum 2.6 -> 1.0 of today (A-023; contested). Releases ~4 x 10^31 J of tidal heat (estimate). Timing not computed. Early tides ~3400x today's.
++10 kyr to +1 Myr,Moon recedes toward ~10-20 Earth radii,Estimate,Early tides ~3400x today's.
++16 to +35 Myr,Laplace-plane transition at ~17 Earth radii drains the spin,Contested,1.8 -> 1.0 of today's angular momentum; Earth's tilt falls from 70 deg; Moon's orbit left tilted ~5 deg (Cuk et al. 2016; A-023). ~2 x 10^31 J of tidal heat (estimate).
 +70 Myr,Magma ocean near-solid; KREEP left between crust and mantle,Contested,Rb-Sr anorthosite ages.
 +150 Myr,Tidal remelting resets lunar rock ages (~4.35 Ga),Contested,Nimmo et al. 2024.
 +3 Gyr,Annular eclipses begin,Estimate,Far Moon becomes smaller than near Sun. Roughly 1-2 Gyr ago.

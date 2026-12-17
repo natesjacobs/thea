@@ -26,7 +26,7 @@ A giant impact is consensus. Which impact is not. Every model has to explain thr
 - Mass ~0.30 Earth masses, ~2.8 Mars masses (A-002). Radius ~4,600 km (A-010). Larger than the canonical Mars-mass impactor. Differentiated: an iron core ~30% of its mass under an FeO-rich mantle.
 - Formed in the inner disk, near 1 AU. Inner-system origin is the current lead. A carbonaceous, outer-system Theia is contested.
 - **Speculative:** Belbruno & Gott 2005. Theia grew at Earth's L4 or L5 point, 60° ahead or behind in the same orbit, and later drifted out. That would explain both the shared composition and the low impact speed. It is not a standard simulation outcome.
-- **Proto-Earth spin (anchor choice).** A 4-hour day (A-004). Giant-impact simulations leave embryos spinning fast with random axes (Kokubo & Genda 2010). This anchor sets the axis along the hit, so spin and impact add. The system ends with 2.6 times today's angular momentum and must drain it (A-023).
+- **Proto-Earth spin (anchor choice).** A 2.9-hour day, axis tipped over and spinning backwards (A-004). Giant-impact simulations leave embryos spinning fast with random axes (Kokubo & Genda 2010). The hit and the old spin combine to 1.8 times today's angular momentum, with Earth tilted 70°. That is the starting point Ćuk et al. 2016 need to drain it (A-023).
 
 ## The sequence
 
@@ -46,8 +46,8 @@ In the co-orbital version, Theia sits at L4 for tens of Myr, is nudged into a ho
 |---|---|---|
 | Mass | ~0.71 Earth masses (A-009) | ~0.30 Earth masses (A-002) |
 | Radius | ~5,800 km | ~4,600 km, between Mars and Earth |
-| Spin | 4-hr day, axis along the hit (A-004) | Unknown. Random, from its own earlier impacts |
-| Axial tilt | ~30°, axis along the hit (A-004). Set by earlier giant impacts | Unknown |
+| Spin | 2.9-hr day, backwards and tipped over (A-004) | Unknown. Random, from its own earlier impacts |
+| Axial tilt | 137° from its orbit's axis (A-004). Set by earlier giant impacts | Unknown |
 | Interior | Core formed. Radioactive heating ~4× today's | Iron core ~30% of its mass under an FeO-rich mantle |
 | Surface | Probably solid. The magma ocean from the last giant impact froze within a few Myr. Dark basaltic crust, giant basins, volcanoes, steady planetesimal hits. No continents. No known plate tectonics; possibly heat-pipe volcanism. Steam and CO₂ atmosphere, perhaps some water oceans | Probably like early Mars: crust, volcanoes, a thin atmosphere. Lower gravity allows taller relief. Thermal state open (A-017) |
 
@@ -91,7 +91,7 @@ The canon approach, sky views and tides included: `last-years-approach-2.md`. Sc
 
 The canon impact: `impact-scenario-2.md`. Scenario 1's intact Moon: `impact-scenario-1.md`.
 
-- **0 min.** Contact at 30°, 9.2 km/s (A-003). Late afternoon on the equator.
+- **0 min.** Contact at 30°, 9.2 km/s (A-003). Morning, about 8 a.m., on the equator.
 - **0–10 min.** Shock waves of tens to hundreds of GPa cross both bodies. Energy ~5 × 10³¹ J, about ten billion Chicxulubs. *Estimate.* The contact zone vaporizes. The hottest material passes 10⁴ K. *Estimate.*
 - **10 min–1 hr.** Theia flattens against Earth. Its iron core, denser and more compact, ploughs into Earth's mantle.
 - **Hours to a day.** Theia's core sinks through the molten mantle and joins Earth's. Almost none of it reaches orbit, which is why the Moon is short of iron.
@@ -101,13 +101,13 @@ The canon impact: `impact-scenario-2.md`. Scenario 1's intact Moon: `impact-scen
 
 ### The first centuries
 
-- In this anchor the first years are the synestia (`impact-scenario-2.md`). When it contracts, Earth spins near breakup, ~2–3 hr. *Estimate.* In canonical models, ~5 hr. The equator bulges.
+- In this anchor the first years are the synestia (`impact-scenario-2.md`). When it contracts, Earth spins near breakup, ~2.5 hr, tilted 70° (A-023). In canonical models, ~5 hr. The equator bulges.
 - In orbit: 1.3–3 lunar masses of debris. In the canonical case it is 10–20% vapor. In a synestia, 80–90%, and there is no clear edge between planet and disk.
 - Earth sits inside an atmosphere of rock vapor: SiO, Na, K, Mg, Fe, thousands of kelvin. The photosphere sits where silicate condenses, ~2,000–2,300 K. Molten rock rains back out.
 - Silicate vapor is too heavy to escape. The system is close to closed.
 - Volatiles leave slowly. K and Rb isotopes say the vapor was 98–99% saturated as it lost them (Nie & Dauphas 2019). A slow leak, not a blow-off.
 - From above the clouds: a glowing, flattened, orange-white body, turning visibly in a few hours. There is no surface to stand on. *Estimate.*
-- Then the spin drain (A-023). Tides slow Earth to ~5 hr and release ~4 × 10³¹ J, about the impact's energy again, over the drain's length. The magma ocean lasts longer. *Estimate.*
+- Then the spin drain (A-023), tens of Myr later. Tides release ~2 × 10³¹ J, a third to half of the impact's energy, spread over that time. *Estimate.*
 
 ### The Moon assembles
 
@@ -144,7 +144,7 @@ From Earth, the glow fades as the crust closes over. The Moon turns grey.
 - Tidal push falls off steeply with distance. Recession was violent at first. The Moon likely moved from ~5 to beyond ~10–20 Earth radii within 10⁴–10⁶ years. *Estimate.*
 - Tides on Earth at 4 Earth radii: ~3,400 times today's. *Estimate.*
 - A magma-ocean Earth dissipates tides very differently from an ocean Earth. Rates in this period are poorly known.
-- On the way out the Moon passes through the evection resonance. In this anchor the drain must work there: from 2.6 times today's angular momentum to 1.0 (A-023). Contested.
+- With Earth tilted 70°, the Moon's orbit starts in Earth's tilted equator. At ~17 Earth radii the Sun takes over steering it: the Laplace-plane transition. The orbit goes unstable, tilts and stretches; tides pass the excess angular momentum to Earth's orbit. 1.8 times today's falls to 1.0, Earth's tilt falls, and the Moon keeps a tilted orbit (Ćuk et al. 2016, 2021). Contested (Tian & Wisdom 2020). In this anchor it must work (A-023).
 - ~4.35 Ga: tidal heating, set by the orbit's evolution, may have remelted the Moon and reset its rock ages (Nimmo et al. 2024).
 - By the Hadean, ~30–40 Earth radii. 1.5–2° across. Day 10–15 hr. *Estimate.*
 - Today: 38.30 ± 0.09 mm/yr (lunar laser ranging, 1970–2015).

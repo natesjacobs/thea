@@ -62,8 +62,8 @@ Positions from Earth's centre. East of the Sun is evening; west is morning. Lati
 - **It never hid.** It stayed at least 33° from the Sun. For the last month it hung in the west after sunset, well south of the Sun's path. A thin crescent, larger each night. Visible in daylight for the last day.
 - **The night side glowed.** It was lit by Earth, full and huge in Theia's sky. Strong earthshine. Its surface temperature is open (A-017). If Theia ran hot, its night side would glow red too.
 - **No eclipse.** Theia never crossed the Sun as seen from Earth.
-- **The impact was late afternoon.** The spin axis is along the hit (A-004), so contact is on the equator. Theia hit 63° east of the noon line: about 4 p.m. local time, in hours of today's length. The day was 4 hours long.
-- **Obliquity ~30°.** Set by the hit's tilt out of the orbital plane. Today it is 23.4°.
+- **The impact was in the morning.** Contact was on the equator, 59° west of the noon line: about 8 a.m. local time, in hours of today's length. The day was 2.9 hours long, and Earth spun backwards, tipped over (A-004).
+- **After impact, Earth is tilted 70°.** The hit and the old spin combine that way by choice, for the spin drain (A-023). Today it is 23.4°.
 - A surface observer sees Theia shifted from these positions by up to ~10° an hour out, and more in the last minutes. *Estimate.*
 
 ## Earth from Theia

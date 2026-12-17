@@ -1,4 +1,5 @@
-"""Synestia check for impact scenario 2, the canon path (A-002 to A-004, A-009, A-010, A-023). Arithmetic, not an SPH run.
+"""Synestia check for impact scenario 2, the canon path (A-002, A-003, A-009, A-010, A-023).
+Rows add target spin aligned with the hit. Scenario 2's spin is not aligned (A-004); its total is a vector sum, in approach_3d.py. Arithmetic, not an SPH run.
 
 Slow approach (v_inf 2.6 km/s, A-011). Post-impact angular momentum = orbital +
 target spin. Spin calibrated to 1.05 M_E at 2.4 hr = 2.7 L_EM (Carter et al. 2020).
@@ -49,5 +50,5 @@ for f in (0.13, 0.20, 0.25, 0.30, 0.35):
     for p in (None, 4, 3):
         for th in (30, 45):
             v, lo, lt, qs, k = case(f, p, th)
-            mark = "  <- scenario 2" if (f, p, th) == (0.30, 4, 30) else ""
+            mark = "  <- scenario 2: the hit alone; spin per A-004 adds sideways, total 1.8 L_EM (approach_3d.py)" if (f, p, th) == (0.30, None, 30) else ""
             print(f"{f:5.2f} {str(p):>5} {th:5d}  | {v:6.2f}  {lo:5.2f}  {lt:5.2f}  {qs:7.1e}  {k:4.2f}{mark}")
