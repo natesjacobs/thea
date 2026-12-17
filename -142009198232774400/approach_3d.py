@@ -1,12 +1,12 @@
-"""Scenario 2 approach in 3D: tilted orbits, the transit of Earth seen from Theia,
+"""Scenario 2 approach in 3D (part one for the canon path): tilted orbits, the transit of Earth seen from Theia,
 past close passes, and when the hit becomes certain.
 
-Sun, proto-Earth and Theia as point masses (A-013, but no longer one plane).
-Scenario 2 bodies (A-022), lane and tilt (A-024). The tilt enters as the angle BETA
+Sun, proto-Earth and Theia as point masses, in 3D.
+Bodies and contact A-002 to A-004, A-009, A-010; tilt A-013; lane A-024. The tilt enters as the angle BETA
 that the contact velocity leans out of Earth's orbital plane; it gives the mutual
 inclination printed below. Modeled, not published.
 
-Run:  python3 -I approach_3d.py            (needs: pip install rebound)
+Run:  python3 -I approach_3d.py            (tables, transit, passes; needs: pip install rebound)
       python3 -I approach_3d.py certainty  (slow: ~10 min)
 """
 import math
@@ -106,6 +106,107 @@ def last_year():
           f"fully on the disc {(full[:, 0].max() - full[:, 0].min()) * 24:.1f} hr")
 
 
+def sample(times):
+    """States (Sun, Earth, Theia positions and velocities) at the given times (s, <= 0)."""
+    s = make_sim(contact())
+    out = {}
+    for t in sorted(set(times), reverse=True):
+        if t < 0:
+            s.integrate(t, exact_finish_time=1)
+        out[t] = [(np.array(q.xyz), np.array(q.vxyz)) for q in s.particles]
+    return out
+
+
+def view3(obs, tgt, sun, r_tgt, albedo):
+    """Elongation (deg, + east of the Sun), latitude off the ecliptic (deg), size (deg), mag, lit."""
+    to_t, to_s = tgt - obs, sun - obs
+    d = np.linalg.norm(to_t)
+    el = angle(to_s, to_t)
+    if np.cross(to_s, to_t)[2] < 0:
+        el = -el
+    lat = math.degrees(math.asin(to_t[2] / d))
+    s_t, o_t = sun - tgt, obs - tgt
+    alpha = math.radians(angle(s_t, o_t))
+    rh = np.linalg.norm(s_t) / AU
+    flux = albedo * (r_tgt / d) ** 2 * A.phase_lambert(alpha) / rh ** 2
+    mag = A.M_SUN_MAG - 2.5 * math.log10(flux) if flux > 0 else float("nan")
+    return el, lat, math.degrees(2 * math.atan(r_tgt / d)), mag, (1 + math.cos(alpha)) / 2
+
+
+def tables():
+    marks = [("1 yr", YEAR), ("6 mo", YEAR / 2), ("3 mo", YEAR / 4), ("1 mo", 30 * DAY),
+             ("2 wk", 14 * DAY), ("1 wk", 7 * DAY), ("5 d", 5 * DAY), ("3 d", 3 * DAY),
+             ("1 d", DAY), ("12 hr", 43200), ("6 hr", 21600), ("2 hr", 7200),
+             ("1 hr", 3600), ("10 min", 600), ("1 min", 60), ("0", 0.0)]
+    monthly = [(f"{m} mo", m * YEAR / 12) for m in range(12, 0, -1)]
+    monthly += [("3 wk", 21 * DAY), ("2 wk", 14 * DAY), ("1 wk", 7 * DAY), ("3 d", 3 * DAY),
+                ("2 d", 2 * DAY), ("1 d", DAY), ("6 hr", 21600), ("1 hr", 3600),
+                ("30 min", 1800), ("10 min", 600), ("1 min", 60)]
+    grid_year = [-k * DAY / 4 for k in range(0, 365 * 4 + 1)]
+    grid_fine = [-k * 60.0 for k in range(0, 40 * 24 * 60 + 1)]
+    st = sample([-dt for _, dt in marks + monthly] + grid_year + grid_fine)
+    P = lambda t: [x[0] for x in st[t]]
+    V = lambda t: [x[1] for x in st[t]]
+    sim = make_sim(st[-YEAR])
+    for name, i in (("Proto-Earth", 1), ("Theia", 2)):
+        o = sim.particles[i].orbit(primary=sim.particles[0])
+        print(f"{name} one year out: a = {o.a / AU:.3f} AU, e = {o.e:.3f}, year = {o.P / DAY:.0f} d")
+    print(f"Mutual inclination one year out: {mutual_inc(sim):.2f} deg")
+    print(f"Hill radius {HILL:,.0f} km; Roche limit 18,500 km")
+    dist = {t: np.linalg.norm(P(t)[2] - P(t)[1]) for t in grid_fine}
+    for label, target in (("Hill entry", HILL), ("Moon distance", A.MOON_D), ("Roche", 18500.0)):
+        t = max(t for t in grid_fine if dist[t] > target)
+        print(f"  {label}: {-t / 3600:.2f} hr ({-t / DAY:.2f} d) before contact")
+    print("\nClosing distance and tides")
+    print("  before | distance km | rel km/s | Theia from Earth | Earth from Theia | tide Earth | tide Theia")
+    for label, dt in marks:
+        p, v = P(-dt), V(-dt)
+        d = np.linalg.norm(p[2] - p[1])
+        f = lambda x: f"{x * 60:.1f}'" if x < 1 else f"{x:.1f} deg"
+        print(f"  {label:6s} | {d:13,.0f} | {np.linalg.norm(v[2] - v[1]):5.2f} | "
+              f"{f(math.degrees(2 * math.atan(A.R_TH / d))):>8s} | {f(math.degrees(2 * math.atan(A.R_PE / d))):>8s} | "
+              f"{A.tide_on_earth(d):10.3g} | {A.tide_on_theia(d):10.3g}")
+    print("\nTheia from Earth || Earth from Theia: elong (+E), lat, size, mag, lit")
+    for label, dt in monthly:
+        S, E, T = P(-dt)
+        te = view3(E, T, S, A.R_TH, A.ALB_TH)
+        ee = view3(T, E, S, A.R_PE, A.ALB_PE)
+        f = lambda x: f"{x * 60:.1f}'" if x < 1 else f"{x:.1f} deg"
+        print(f"  {label:6s} | {te[0]:7.1f} {te[1]:5.1f} {f(te[2]):>8s} {te[3]:6.1f} {te[4]:4.0%} || "
+              f"{ee[0]:7.1f} {ee[1]:5.1f} {f(ee[2]):>8s} {ee[3]:6.1f} {ee[4]:4.0%}")
+    opp = max(grid_year, key=lambda t: abs(view3(P(t)[1], P(t)[2], P(t)[0], A.R_TH, A.ALB_TH)[0]))
+    o = view3(P(opp)[1], P(opp)[2], P(opp)[0], A.R_TH, A.ALB_TH)
+    print(f"\nOpposition: {o[0]:.1f} deg from the Sun, {-opp / DAY:.0f} d out, mag {o[3]:.1f}")
+    late = [t for t in grid_fine if t <= -DAY / 24]
+    mn = min(late, key=lambda t: abs(view3(P(t)[1], P(t)[2], P(t)[0], A.R_TH, A.ALB_TH)[0]))
+    print(f"Smallest elongation in the last 40 d (before the last hour): "
+          f"{abs(view3(P(mn)[1], P(mn)[2], P(mn)[0], A.R_TH, A.ALB_TH)[0]):.1f} deg at {-mn / DAY:.1f} d")
+    first = lambda fn: -max(t for t in grid_year + grid_fine if fn(t)) if any(fn(t) for t in grid_year + grid_fine) else None
+    dd = lambda t: np.linalg.norm(P(t)[2] - P(t)[1])
+    tm = min(t for t in grid_year + grid_fine if math.degrees(2 * math.atan(A.R_TH / dd(t))) >= 31 / 60)
+    te_ = min(t for t in grid_year + grid_fine if A.tide_on_earth(dd(t)) >= 1)
+    tt_ = min(t for t in grid_year + grid_fine if A.tide_on_theia(dd(t)) >= 1)
+    print(f"Theia wider than the full Moon: {-tm / DAY:.1f} d out; tide on Earth = today's lunar: "
+          f"{-te_ / DAY:.1f} d; on Theia: {-tt_ / DAY:.1f} d")
+    S, E, T = P(0.0)
+    _, v = P(0.0), V(0.0)
+    r, w = T - E, V(0.0)[2] - V(0.0)[1]
+    axis = np.cross(r, w); axis /= np.linalg.norm(axis)      # spin axis aligned with the hit (A-004)
+    proj = lambda x: x - (x @ axis) * axis
+    to_sun, to_hit = proj(S - E), proj(r)
+    ha = angle(to_sun, to_hit) * (1 if np.cross(to_sun, to_hit) @ axis > 0 else -1)
+    obliq = angle(axis, np.array([0, 0, 1.0]))
+    print(f"Spin axis along the hit: obliquity {obliq:.0f} deg. Contact point on the equator, "
+          f"{ha:+.0f} deg from the Sun -> local time {12 + ha / 15:.1f} h")
+    ecl = 0
+    for t in grid_fine[: 4 * 60]:
+        S, E, T = P(t)
+        if angle(T - E, S - E) < math.degrees(math.asin(min(1, A.R_TH / np.linalg.norm(T - E)))) - \
+                math.degrees(math.asin(A.R_SUN / np.linalg.norm(S - E))):
+            ecl += 1
+    print(f"Minutes the Sun is fully hidden by Theia from Earth's centre, last 4 hr: {ecl}")
+
+
 def history(years):
     s = make_sim(contact())
     prev2 = prev1 = None
@@ -147,6 +248,8 @@ def forward(state, t0, dv=0.0, dr=0.0):
 
 
 def main():
+    tables()
+    print()
     last_year()
     passes, saves = history(1500)
     print(f"\nClose passes inside 2 mutual Hill radii ({HILL:,.0f} km), last 1,500 years")

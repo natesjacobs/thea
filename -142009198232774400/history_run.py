@@ -1,4 +1,5 @@
-"""Approach history: the centuries before contact, and when the hit becomes certain.
+"""Scenario 1 (planar, canonical inputs; the S1 values in assumptions.md).
+Approach history: the centuries before contact, and when the hit becomes certain.
 
 Sun, proto-Earth and Theia, point masses, one plane (A-013). Same contact state as
 approach_run.py (A-002, A-003, A-009, A-010). Integrated backward from contact to

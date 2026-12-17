@@ -6,7 +6,7 @@ Fictional worldbuilding for a story about civilizations, time, and the decline o
 
 A hard-SF ecosystem set in the *real* physical solar system, spanning its formation through the Sun's end as a white dwarf. The science is meant to be defensible — real consensus where consensus exists, flagged speculation where it doesn't. The fiction lives in the gaps.
 
-The title "Thea" refers to the Mars-sized body (conventionally spelled Theia) whose collision with proto-Earth formed the Moon.
+The title "Thea" refers to the body (conventionally spelled Theia) whose collision with proto-Earth formed the Moon. Usually drawn as Mars-sized; in this repo about 0.3 Earth masses, nearly three Mars masses (see `-142009198232774400/assumptions.md`).
 
 ## Prose style
 

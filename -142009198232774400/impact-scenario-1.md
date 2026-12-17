@@ -1,6 +1,6 @@
 # Impact scenario 1
 
-One worked impact, contact to +100 yr. Heuristic: orbit and tide arithmetic anchored to Denton et al. 2026, not an SPH run. Not canon: stories may lock it in. Values in `assumptions.md` (A-001 to A-020). Everything computed here is modeled.
+One worked impact, contact to +100 yr. Heuristic: orbit and tide arithmetic anchored to Denton et al. 2026, not an SPH run. The alternative to the canon synestia (`impact-scenario-2.md`, A-021). Uses the *S1* values in `assumptions.md` (A-001 to A-020); the IDs cited below held those values when this was written. Everything computed here is modeled.
 
 ## Inputs
 

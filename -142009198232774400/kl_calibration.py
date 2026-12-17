@@ -1,4 +1,5 @@
-"""K (escape ratio) and L (spin budget) for the Theia anchor.
+"""Scenario 1 (planar, canonical inputs; the S1 values in assumptions.md).
+K (escape ratio) and L (spin budget) for the Theia anchor.
 
 Analytic calibration against published anchors. Not an SPH simulation.
 Run with: python3 -I kl_calibration.py

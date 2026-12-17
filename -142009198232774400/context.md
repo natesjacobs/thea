@@ -17,14 +17,16 @@ A giant impact is consensus. Which impact is not. Every model has to explain thr
 - **Many impacts** (Rufu et al. 2017). Twenty or so smaller hits, each making a moonlet. The moonlets merge over tens of Myr. Averaging dilutes any one impactor.
 - **Immediate satellite** (Kegerreis et al. 2022; Denton et al. 2026). At high resolution, or with real rock strength, a Moon-mass body is thrown straight into orbit within hours. Denton: a hot but solid Theia, ~2,000 K at the surface, leaves an intact remnant of 1.5–1.8 lunar masses. A colder, stronger Theia, as in a later impact, leaves a classic disk.
 
-**Where it stands.** No model wins. The newest isotope data (Hopp et al. 2025) point to Theia being already Earth-like: born in the inner Solar System, from the same material, possibly slightly closer to the Sun. That rescues the canonical impact without needing heavy mixing. It is the simplest reading and this anchor follows it. With Theia hot but solid, the Moon is thrown out intact within hours (A-017, A-018).
+**Where it stands.** No model wins. The newest isotope data (Hopp et al. 2025) point to Theia being already Earth-like: born in the inner Solar System, from the same material, possibly slightly closer to the Sun. That rescues the canonical impact without heavy mixing, and recent work leans that way. Tungsten still fits poorly.
+
+**This anchor: synestia** (A-021). A larger Theia, a fast-spinning Earth, a slow approach. Earth and the Moon equilibrate in one body of rock vapor, so every isotope matches, tungsten included. The cost is a spin drain that may not work (A-023). The canonical-style alternative, with an intact Moon thrown out in hours, is `impact-scenario-1.md`.
 
 ## Theia
 
-- Mass ~0.13 Earth masses. Radius ~3,500 km, about Mars. Differentiated: an iron core ~30% of its mass under an FeO-rich mantle.
+- Mass ~0.30 Earth masses, ~2.8 Mars masses (A-002). Radius ~4,600 km (A-010). Larger than the canonical Mars-mass impactor. Differentiated: an iron core ~30% of its mass under an FeO-rich mantle.
 - Formed in the inner disk, near 1 AU. Inner-system origin is the current lead. A carbonaceous, outer-system Theia is contested.
 - **Speculative:** Belbruno & Gott 2005. Theia grew at Earth's L4 or L5 point, 60° ahead or behind in the same orbit, and later drifted out. That would explain both the shared composition and the low impact speed. It is not a standard simulation outcome.
-- **Proto-Earth spin (anchor choice).** Fast: a few to ~10 hr. Giant-impact simulations leave embryos near breakup spin with random axes (Kokubo & Genda 2010). Canonical runs assume none. This anchor tilts the axis well off Theia's approach, so spin and impact partly cancel and the system lands near today's L_EM without needing evection.
+- **Proto-Earth spin (anchor choice).** A 4-hour day (A-004). Giant-impact simulations leave embryos spinning fast with random axes (Kokubo & Genda 2010). This anchor sets the axis along the hit, so spin and impact add. The system ends with 2.6 times today's angular momentum and must drain it (A-023).
 
 ## The sequence
 
@@ -42,12 +44,12 @@ In the co-orbital version, Theia sits at L4 for tens of Myr, is nudged into a ho
 
 | | Proto-Earth | Theia |
 |---|---|---|
-| Mass | ~0.88 Earth masses | ~0.13 Earth masses |
-| Radius | ~6,150 km | ~3,500 km, about Mars |
-| Spin | Fast, a few to ~10 hr. Axis tilted well off Theia's approach (anchor choice, above) | Unknown. Random, from its own earlier impacts |
-| Axial tilt | Large, set at random by earlier giant impacts | Unknown |
+| Mass | ~0.71 Earth masses (A-009) | ~0.30 Earth masses (A-002) |
+| Radius | ~5,800 km | ~4,600 km, between Mars and Earth |
+| Spin | 4-hr day, axis along the hit (A-004) | Unknown. Random, from its own earlier impacts |
+| Axial tilt | ~30°, axis along the hit (A-004). Set by earlier giant impacts | Unknown |
 | Interior | Core formed. Radioactive heating ~4× today's | Iron core ~30% of its mass under an FeO-rich mantle |
-| Surface | Probably solid. The magma ocean from the last giant impact froze within a few Myr. Dark basaltic crust, giant basins, volcanoes, steady planetesimal hits. No continents. No known plate tectonics; possibly heat-pipe volcanism. Steam and CO₂ atmosphere, perhaps some water oceans | Probably like early Mars: crust, volcanoes, a thin atmosphere. Lower gravity allows taller relief. If hot (Denton et al. 2026), interior near melting |
+| Surface | Probably solid. The magma ocean from the last giant impact froze within a few Myr. Dark basaltic crust, giant basins, volcanoes, steady planetesimal hits. No continents. No known plate tectonics; possibly heat-pipe volcanism. Steam and CO₂ atmosphere, perhaps some water oceans | Probably like early Mars: crust, volcanoes, a thin atmosphere. Lower gravity allows taller relief. Thermal state open (A-017) |
 
 All of the surface row is inference. The impact erased every record.
 
@@ -61,7 +63,7 @@ The rest of the Solar System:
 
 1. **The gas disk goes.** For ~3–5 Myr, gas drag keeps orbits round and flat. Then it is gone and nothing damps the embryos' motion.
 2. **Tugs add up.** Neighbours pull on each other at every conjunction. Orbits grow eccentric. The time until orbits cross grows exponentially with spacing: thousands of years at a few Hill radii, millions to tens of millions at ~10 (Chambers et al. 1996).
-3. **Crossing orbits make each pass a dice roll.** Any one pass rarely hits. But gravity bends near-misses inward. At ~2 km/s closing speed against ~10 km/s escape speed, the target is ~25× its true size. Conjunctions come every few decades, and a hit is likely within 10–100 Myr.
+3. **Crossing orbits make each pass a dice roll.** Any one pass rarely hits. But gravity bends near-misses inward. At ~2 km/s closing speed against ~10 km/s escape speed, the target is ~25× its true size. Conjunctions come every few years to decades, and a hit is likely within 10–100 Myr.
 4. **The inner system can't throw planets away.** Ejecting a body takes a kick near orbital speed, ~30 km/s here. An Earth-sized planet can give ~11 km/s. That ratio, the Safronov number, is ~0.07 at 1 AU; below 1, close passes end in collisions, not ejections. So 30–40 embryos merged into four planets.
 5. **The co-orbital variant (speculative).** A body at L4 is stable. Kicks widen its swing into a horseshoe, and then into a chaotic path. That path delivers it at near-zero relative speed, which is what the canonical impact needs.
 
@@ -77,33 +79,35 @@ How common:
 
 ### The last day
 
-One approach worked in detail, sky views and tides included: `last-years-approach-1.md`.
+The canon approach, sky views and tides included: `last-years-approach-2.md`. Scenario 1's: `last-years-approach-1.md`.
 
-- Theia enters Earth's Hill sphere, ~1.43 million km out, ~6 days before contact. *Modeled* (`last-years-approach-1.md`).
-- It accelerates from ~2.7 km/s to 9.5 km/s, just above the mutual escape speed of 9.1 km/s (A-003).
-- An hour out, at ~30,000–35,000 km, it spans ~12–13° of Earth's sky, about twenty-five full Moons. At contact it fills the sky. *Estimate.*
-- It crosses the Roche limit, ~18,500 km, about 23 minutes out. Too fast to break up. In the last minutes both bodies bulge toward each other by kilometres to tens of kilometres. *Estimate.*
+- Theia enters Earth's Hill sphere, ~1.5 million km out, ~6 days before contact. *Modeled.*
+- It accelerates from ~2.7 km/s to 9.2 km/s, just above the mutual escape speed of 8.8 km/s (A-003).
+- It never hides in the Sun's glare. For the last month it is a crescent in the evening sky, at least 33° from the Sun, larger each night.
+- An hour out, at ~33,000 km, it spans ~16° of Earth's sky, about thirty full Moons. At contact it fills the sky. *Modeled.*
+- It crosses the Roche limit, ~18,500 km, about 19 minutes out. Too fast to break up. In the last minutes both bodies bulge toward each other by kilometres to tens of kilometres. *Estimate.*
 
 ### Impact
 
-One impact worked in detail, second pass and first century included: `impact-scenario-1.md`.
+The canon impact: `impact-scenario-2.md`. Scenario 1's intact Moon: `impact-scenario-1.md`.
 
-- **0 min.** Contact at ~45°, the most probable angle for any impact. ~9.5 km/s (A-003).
-- **0–10 min.** Shock waves of tens to hundreds of GPa cross both mantles. Total energy ~4–10 × 10³¹ J, about ten billion Chicxulubs. *Estimate.* The contact zone vaporizes. The hottest material passes 10⁴ K. *Estimate.*
-- **10 min–1 hr.** Theia shears across Earth's face. Its mantle smears into a long arm. Its iron core, denser and more compact, ploughs into Earth's mantle.
-- **1–5 hr.** The arm wraps around the planet. Gravity from the distorted, spinning mass torques material into orbit. Part of Theia comes back and hits a second time. In the hot-Theia case, a coherent body separates and stays in orbit at ~5 hr.
+- **0 min.** Contact at 30°, 9.2 km/s (A-003). Late afternoon on the equator.
+- **0–10 min.** Shock waves of tens to hundreds of GPa cross both bodies. Energy ~5 × 10³¹ J, about ten billion Chicxulubs. *Estimate.* The contact zone vaporizes. The hottest material passes 10⁴ K. *Estimate.*
+- **10 min–1 hr.** Theia flattens against Earth. Its iron core, denser and more compact, ploughs into Earth's mantle.
 - **Hours to a day.** Theia's core sinks through the molten mantle and joins Earth's. Almost none of it reaches orbit, which is why the Moon is short of iron.
-- At least the upper half of Earth's mantle melts.
-- About 2% of Earth's mass in Theia mantle may reach the solid lower mantle. If it was 2–3.5% denser, it sinks and piles at the core-mantle boundary. Those piles may be the two LLVPs (large low-velocity provinces) under Africa and the Pacific today (Yuan et al. 2023). Contested.
+- **Hours to days.** The mass settles into a synestia: one spinning body of rock vapor and melt, ~50,000 km across, with no edge between planet and disk (Lock et al. 2018).
+- Most of both mantles melts. The outer layers vaporize.
+- About 2% of Earth's mass in Theia mantle may reach the solid lower mantle. If it was 2–3.5% denser, it sinks and piles at the core-mantle boundary. Those piles may be the two LLVPs (large low-velocity provinces) under Africa and the Pacific today (Yuan et al. 2023). Modeled for a canonical impact; a synestia's heavier mixing may not leave them. Contested.
 
 ### The first centuries
 
-- Earth spins once every ~5 hr. In high-angular-momentum models, 2–3 hr. The equator bulges.
+- In this anchor the first years are the synestia (`impact-scenario-2.md`). When it contracts, Earth spins near breakup, ~2–3 hr. *Estimate.* In canonical models, ~5 hr. The equator bulges.
 - In orbit: 1.3–3 lunar masses of debris. In the canonical case it is 10–20% vapor. In a synestia, 80–90%, and there is no clear edge between planet and disk.
 - Earth sits inside an atmosphere of rock vapor: SiO, Na, K, Mg, Fe, thousands of kelvin. The photosphere sits where silicate condenses, ~2,000–2,300 K. Molten rock rains back out.
 - Silicate vapor is too heavy to escape. The system is close to closed.
 - Volatiles leave slowly. K and Rb isotopes say the vapor was 98–99% saturated as it lost them (Nie & Dauphas 2019). A slow leak, not a blow-off.
 - From above the clouds: a glowing, flattened, orange-white body, turning visibly in a few hours. There is no surface to stand on. *Estimate.*
+- Then the spin drain (A-023). Tides slow Earth to ~5 hr and release ~4 × 10³¹ J, about the impact's energy again, over the drain's length. The magma ocean lasts longer. *Estimate.*
 
 ### The Moon assembles
 
@@ -118,7 +122,7 @@ How fast depends on the model.
 | Synestia | Years to decades | Grows inside tens of bars of rock vapor at 3,000–4,000 K |
 | Many impacts | Tens of Myr | Moonlets merge |
 
-This anchor: an intact body separates at ~5 hr (A-018). Other models put most of the mass in place within 1–100 years. The surface is molten throughout.
+This anchor: synestia (A-018). A seed in weeks, most of the mass in about a year, free of the vapor after several to tens of years (Lock et al. 2018). The surface is molten throughout.
 
 From Earth, through breaks in the cloud: a red-orange Moon, ~10° across, twenty times its present width. It crosses the sky in hours. Its orbital period is ~10–15 hr. *Estimate.*
 
@@ -140,7 +144,7 @@ From Earth, the glow fades as the crust closes over. The Moon turns grey.
 - Tidal push falls off steeply with distance. Recession was violent at first. The Moon likely moved from ~5 to beyond ~10–20 Earth radii within 10⁴–10⁶ years. *Estimate.*
 - Tides on Earth at 4 Earth radii: ~3,400 times today's. *Estimate.*
 - A magma-ocean Earth dissipates tides very differently from an ocean Earth. Rates in this period are poorly known.
-- On the way out the Moon passes through the evection resonance. Angular momentum may have been drained there.
+- On the way out the Moon passes through the evection resonance. In this anchor the drain must work there: from 2.6 times today's angular momentum to 1.0 (A-023). Contested.
 - ~4.35 Ga: tidal heating, set by the orbit's evolution, may have remelted the Moon and reset its rock ages (Nimmo et al. 2024).
 - By the Hadean, ~30–40 Earth radii. 1.5–2° across. Day 10–15 hr. *Estimate.*
 - Today: 38.30 ± 0.09 mm/yr (lunar laser ranging, 1970–2015).

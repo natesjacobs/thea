@@ -1,6 +1,6 @@
 # K and L calibration
 
-Working note for the Theia anchor. Analytic, not an SPH run. Reproduce with `python3 -I kl_calibration.py`. Input values are registered in `assumptions.md`.
+Working note for the Theia anchor, scenario 1 (canonical inputs, the *S1* values in `assumptions.md`). Scenario 2's K is in `synestia_check.py`. Analytic, not an SPH run. Reproduce with `python3 -I kl_calibration.py`. Input values are registered in `assumptions.md`.
 
 ## Definitions
 

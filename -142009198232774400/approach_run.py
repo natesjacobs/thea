@@ -1,4 +1,5 @@
-"""Last year's approach: Sun, proto-Earth and Theia, point masses, one plane.
+"""Scenario 1 (planar, canonical inputs; the S1 values in assumptions.md).
+Last year's approach: Sun, proto-Earth and Theia, point masses, one plane.
 
 Integrated backward one year from contact. Contact values from assumptions.md
 (A-002, A-003, A-009, A-010). Modeled, not published.

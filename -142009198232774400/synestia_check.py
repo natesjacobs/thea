@@ -1,4 +1,4 @@
-"""Synestia check for impact scenario 2. Arithmetic, not an SPH run.
+"""Synestia check for impact scenario 2, the canon path (A-002 to A-004, A-009, A-010, A-023). Arithmetic, not an SPH run.
 
 Slow approach (v_inf 2.6 km/s, A-011). Post-impact angular momentum = orbital +
 target spin. Spin calibrated to 1.05 M_E at 2.4 hr = 2.7 L_EM (Carter et al. 2020).
